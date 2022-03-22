@@ -3,5 +3,5 @@
 02. ProBuilder로 맵 생성
 03. Material 생성    
 04. Character Import    
-05. FBX Export 설치 방법
+05. FBX Export 기초
 06. Quick Search
